@@ -1,0 +1,9 @@
+* taglib-bindings
+
+Common Lisp bindings for the taglib library, a library to read or write audio files metadata.
+
+|---------+------------------------------------------------------------|
+| source  | git:https://forge.tedomum.net/dimucolor/cl-taglib-bindings.git|
+| commit  | 0000000                                                    |
+| systems | taglib-bindings                                           |
+|---------+------------------------------------------------------------|
